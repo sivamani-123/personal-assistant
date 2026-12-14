@@ -1,0 +1,65 @@
+text,intent
+remind me to check mail at 6 pm,remind
+remind me in 10 minutes to call mom,remind
+set a reminder to pay the bill,remind
+don't let me forget to send the report,remind
+remind me daily at 9 am to check emails,remind
+alert me at 5 pm,remind
+i keep forgetting to drink water remind me,remind
+wake me up to the meeting reminder at 8,remind
+send a message to ravi saying i will be late,send_message
+whatsapp mom that i reached,send_message
+send whatsapp to priya happy birthday,send_message
+message john saying the meeting is at 5,send_message
+tell dad i am coming,send_message
+text kiran that call me,send_message
+ravi ko message bhejo,send_message
+drop a message to sita,send_message
+show map from hyderabad to warangal,directions
+directions from ameerpet to airport,directions
+distance from x to y,directions
+how far is it from delhi to agra,directions
+navigate from home to office,directions
+route from gachibowli to secunderabad,directions
+check maps from pune to mumbai,directions
+way to the railway station from here,directions
+play arijit singh songs on spotify,play_music
+play music,play_music
+play telugu songs on youtube music,play_music
+listen to lofi on spotify,play_music
+put on some relaxing music,play_music
+i want to hear old hindi songs,play_music
+play believer song,play_music
+start my workout playlist,play_music
+open youtube,youtube
+search python tutorial on youtube,youtube
+youtube cooking videos,youtube
+show me cricket highlights on youtube,youtube
+watch machine learning course on youtube,youtube
+open youtube and search news,youtube
+find a video on yoga,youtube
+play trailer video on youtube,youtube
+check my mail,check_mail
+open gmail,check_mail
+check emails,check_mail
+any new mail open inbox,check_mail
+open my inbox,check_mail
+show my email,check_mail
+check mail now,check_mail
+open mail app,check_mail
+remember that my wifi password is in the drawer,remember
+note that the car service is on friday,remember
+save this my locker number is 42,remember
+remember ravi likes coffee,remember
+keep a note passport is in the cupboard,remember
+note down project deadline is monday,remember
+remember i parked on level 3,remember
+store this info rent is due on the fifth,remember
+where is my passport,ask
+what did i tell you about the car,ask
+when is the project deadline,ask
+what is my locker number,ask
+what are my pending tasks,ask
+who likes coffee,ask
+where did i park,ask
+what is machine learning,ask
